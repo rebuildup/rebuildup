@@ -4,37 +4,11 @@ After Effects tools · Web apps · Video — design&nbsp;×&nbsp;code&nbsp;×&nb
 
 ## Selected work
 
-<picture>
-<source media="(prefers-color-scheme: light)" srcset="https://rebuildup.dev/github-profile/showcase-light.webp">
-<img src="https://rebuildup.dev/github-profile/showcase.webp" width="800" alt="Selected work showcase — animated relay of ProtoType, FlashBeat, MultiSlicer, Aulymo, FoldLayers, うごいた, homura and 高専プロコン PV">
-</picture>
+- [宇部高専キャンパスマップ](https://rebuildup.dev/portfolio/ube-kosen-map) — interactive 3D campus map
+- [REEL 2025](https://rebuildup.dev/portfolio/reel-2025) — video and motion design reel
+- [動いたっ！ イラストアニメーション](https://rebuildup.dev/portfolio/ugoita) — illustration animation
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<b>Tools &amp; games</b>
-
-<b><a href="https://rebuildup.dev/portfolio/prototype">ProtoType</a></b> — WebGL typing game<br>
-<b><a href="https://rebuildup.dev/portfolio/flashbeat">FlashBeat</a></b> — Unity rhythm game · U-16 技術賞・企業賞<br>
-<b><a href="https://rebuildup.dev/portfolio/multislicer">MultiSlicer</a></b> — AE image-slice effect plugin<br>
-<b><a href="https://rebuildup.dev/portfolio/aulymo-v02">Aulymo</a></b> — automatic lyric-motion AE script<br>
-<b><a href="https://rebuildup.dev/portfolio/foldlayers">FoldLayers</a></b> — AE group-layer visibility plugin
-
-</td>
-<td width="50%" valign="top">
-
-<b>Motion &amp; video</b>
-
-<b><a href="https://rebuildup.dev/portfolio/ugoita">うごいた</a></b> — illustration animation<br>
-<b><a href="https://rebuildup.dev/portfolio/homura">homura</a></b> — song MV<br>
-<b><a href="https://rebuildup.dev/portfolio/kosen-procon-pv">高専プロコン PV</a></b> — unofficial PV<br>
-<br>
-All works → <a href="https://rebuildup.dev/portfolio">rebuildup.dev/portfolio</a>
-
-</td>
-</tr>
-</table>
+[All works →](https://rebuildup.dev/portfolio)
 
 ## Profile
 
